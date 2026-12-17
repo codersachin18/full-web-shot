@@ -1,0 +1,14 @@
+[package]
+name = "full-web-shot"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+reqwest = { version = "0.12", features = ["blocking"] }
+anyhow = "1.0"
+chrono = "0.4"
+dirs = "5.0"
+urlencoding = "2.1"
+clap = { version = "4.5", features = ["derive"] }
+colored = "2.1"
+indicatif = "0.17"
